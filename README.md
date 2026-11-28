@@ -292,8 +292,7 @@ La aplicación fue ejecutada en un emulador Android Pixel 6.
 
 ## 20. Video de presentación
 
-Enlace pendiente de agregar después de la grabación.
-
+https://youtu.be/sJQ-aIqNPU0
 ---
 
 Proyecto académico desarrollado para la Fundación Universitaria María Cano.
